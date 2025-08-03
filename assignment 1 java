@@ -1,0 +1,26 @@
+Operators in Java are special symbols that perform operations on variables and values. They are categorized based on their functionality: 
+•	Arithmetic Operators:
+
+Operators :- 
+	 Operater is a special symbol which is used to perform operations on operands.
+	Operaters are ten types they are
+1.	Arithmetic operators
+2.	Relational operators
+3.	Logical operators
+4.	Assignment operators
+5.	Bitwise operators
+6.	Tenary operators
+7.	Unary operators
+8.	Type caste operators
+9.	Instance of operators
+10.	Concatenation operators
+
+•	Arithmetic operators
+	Arithmetic operators are used to perform arithmetical calculations in computer programming
+	Arithmetic operators five types they are
+1.	Addition (+)
+2.	Subtraction (-)
+3.	Multiplication (*)
+4.	Division (/)
+5.	Modules (%)
+
